@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0B1221"/>
+  <defs>
+    <linearGradient id="nexGrad" x1="12" y1="50" x2="52" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <path d="M16 48L32 15L48 48H41.4L32 28.1L22.6 48H16Z" fill="url(#nexGrad)"/>
+  <circle cx="32" cy="46" r="3" fill="#0EA5E9"/>
+</svg>

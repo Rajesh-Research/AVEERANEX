@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vision & Mission | AVEERANEX</title>
+  <meta name="description" content="Our Vision and Mission at AVEERANEX (OPC) Private Limited.">
+  <link rel="icon" type="image/svg+xml" href="/assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=dark9">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =====================================================================
+       FULL-SCREEN PORTAL: GLOWING "WELCOME TO AVEERANEX" -> CLICK -> MENU
+       ===================================================================== -->
+  <div id="welcome-portal" class="welcome-portal is-dismissed" data-portal-mode="overlay" aria-hidden="true" role="dialog" aria-label="AVEERANEX Portal">
+    <div class="welcome-stage">
+      <p class="welcome-prefix">Welcome to</p>
+
+      <button type="button" id="welcome-brand-trigger" class="welcome-brand-btn" aria-expanded="false" aria-controls="our-info-wrap" aria-label="Enter AVEERANEX">
+        <div class="welcome-logo-wrap">
+          <canvas id="welcome-sparkles" class="welcome-sparkle-canvas" aria-hidden="true"></canvas>
+          <img src="/assets/images/aveeranex-logo-light.png?v=dark5" alt="AVEERANEX" class="welcome-logo-img">
+        </div>
+        <span class="welcome-pillars">
+          <span>Research</span>
+          <span class="dot-b" aria-hidden="true"></span>
+          <span>Technology</span>
+          <span class="dot-g" aria-hidden="true"></span>
+          <span>Innovation</span>
+        </span>
+      </button>
+
+      <!-- Step 2: OUR INFO Tab -> Step 3: Clean Pure Menu Options (No Subtext, No Arrows) -->
+      <div id="our-info-wrap" class="our-info-wrap">
+        <button type="button" id="our-info-tab" class="our-info-tab" aria-expanded="false" aria-controls="welcome-menu-panel">
+          Our Info
+        </button>
+
+        <div class="our-info-connector" aria-hidden="true"></div>
+
+        <nav id="welcome-menu-panel" class="welcome-menu-panel" aria-label="Our Info Menu">
+          <div class="welcome-menu-grid">
+            <a href="/#home" class="welcome-menu-item">
+              <span class="wmi-title">Home</span>
+            </a>
+
+            <a href="/about" class="welcome-menu-item">
+              <span class="wmi-title">About</span>
+            </a>
+
+            <a href="/vision-mission" class="welcome-menu-item">
+              <span class="wmi-title">Vision &amp; Mission</span>
+            </a>
+
+            <a href="/products" class="welcome-menu-item">
+              <span class="wmi-title">Products</span>
+            </a>
+
+            <a href="/team" class="welcome-menu-item">
+              <span class="wmi-title">Team</span>
+            </a>
+
+            <a href="/contact" class="welcome-menu-item">
+              <span class="wmi-title">Contact</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       PERSISTENT DARK HEADER
+       ===================================================================== -->
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <button type="button" class="brand-logo-btn" data-open-portal-menu aria-label="Open AVEERANEX Menu">
+        <img src="/assets/images/aveeranex-logo-light.png?v=dark5" alt="AVEERANEX">
+      </button>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="/#home" class="nav-link">Home</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/vision-mission" class="nav-link is-active">Vision &amp; Mission</a>
+        <a href="/products" class="nav-link">Products</a>
+        <a href="/team" class="nav-link">Team</a>
+        <a href="/contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-utilities">
+        <button type="button" class="icon-btn" data-search-open aria-label="Search AVEERANEX">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+        </button>
+        <button type="button" class="menu-pill-btn" data-open-portal-menu aria-label="Open Our Info menu">
+          Our Info
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Global Dark Search Modal -->
+  <div class="search-modal" aria-hidden="true">
+    <div class="search-modal-backdrop" data-search-close></div>
+    <div class="search-dialog" role="dialog" aria-modal="true" aria-label="Search AVEERANEX">
+      <div class="search-input-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6C7484" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+        <input id="global-search-input" class="search-input" type="search" placeholder="Search Learn, RISEUP, Medico, Vision, Team..." autocomplete="off">
+        <button type="button" class="icon-btn" style="width:auto;padding:0 10px;height:30px;font-size:11px;font-family:var(--font-sharp);" data-search-close>ESC</button>
+      </div>
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero-black">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/#home">Home</a><span>/</span>
+          <span class="current">Vision &amp; Mission</span>
+        </nav>
+        <span class="eyebrow">Institutional Charter</span>
+        <h1 class="page-title">Vision &amp; Mission.</h1>
+        <p class="page-lead">
+          One unified technology vision guiding every AVEERANEX platform — from interactive AI education to competitive innovation and future healthcare readiness.
+        </p>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="sharp-grid-2" style="margin-bottom:56px;">
+          <div class="sharp-card" style="padding:40px;">
+            <span class="eyebrow" style="margin-bottom:14px;">Our Vision</span>
+            <p class="statement-lead">To build a globally recognized technology product ecosystem driven by research, intelligence, and continuous innovation.</p>
+            <p>
+              We aspire to create enduring digital platforms that elevate how people learn complex disciplines, test ideas through structured competition, make informed decisions, and prepare responsibly for an AI-enabled world.
+            </p>
+          </div>
+
+          <div class="sharp-card" style="padding:40px;">
+            <span class="eyebrow" style="margin-bottom:14px;">Our Mission</span>
+            <p class="statement-lead">Turning frontier research into accessible human capability.</p>
+            <ul>
+              <li>Transform academic research and emerging artificial intelligence into practical, reliable digital products.</li>
+              <li>Engineer intelligent, sharp, and intuitive human-centered experiences.</li>
+              <li>Make advanced AI, data science, and clinical readiness broadly accessible to learners and institutions.</li>
+              <li>Deliver scalable platforms backed by transparent, verifiable credentials and privacy-first governance.</li>
+              <li>Continuously advance applied generative, agentic, and simulation technologies.</li>
+            </ul>
+          </div>
+        </div>
+
+        <span class="eyebrow">Guiding Pillars</span>
+        <h2 class="section-title" style="margin-bottom:32px;">Research &rarr; Technology &rarr; Innovation &rarr; Impact.</h2>
+
+        <div class="sharp-grid-2">
+          <div class="sharp-card">
+            <span class="num">RESEARCH RIGOR</span>
+            <h4>Evidence Before Hype</h4>
+            <p>Every curriculum, simulation, and rubric starts with verifiable domain foundations rather than superficial trends.</p>
+          </div>
+          <div class="sharp-card">
+            <span class="num">HUMAN-CENTERED DESIGN</span>
+            <h4>Clarity Without Clutter</h4>
+            <p>Complex concepts become intuitive when precision engineering removes friction instead of adding noise.</p>
+          </div>
+          <div class="sharp-card">
+            <span class="num">VERIFIABLE TRUST</span>
+            <h4>Privacy &amp; Credential Integrity</h4>
+            <p>Zero ad-trackers, ethical clinical guardrails, and tamper-verifiable credentials across our live portals.</p>
+          </div>
+          <div class="sharp-card">
+            <span class="num">GLOBAL OUTLOOK</span>
+            <h4>Built in India, Designed for the World</h4>
+            <p>Serving students, universities, hospitals, and corporate innovators across borders with unified standards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Pure Black Corporate Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="/assets/images/aveeranex-logo-light.png?v=dark5" alt="AVEERANEX — Research · Technology · Innovation">
+          <p>Building intelligence into every digital experience.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="/#home">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/vision-mission">Vision &amp; Mission</a></li>
+            <li><a href="/team">Team &amp; Leadership</a></li>
+            <li><a href="/projects">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.aveeranex.com/products/learn" target="_blank" rel="noopener noreferrer">AVEERANEX Learn &#8599;</a></li>
+            <li><a href="https://riseup.aveeranex.com" target="_blank" rel="noopener noreferrer">AVEERANEX RISEUP &#8599;</a></li>
+            <li><a href="https://medico.aveeranex.com" target="_blank" rel="noopener noreferrer">AI-Ready Medico 2030 &#8599;</a></li>
+            <li><a href="/products">All Products</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:Info@aveeranex.com">Info@aveeranex.com &#8599;</a></li>
+            <li><a href="https://www.linkedin.com/company/aveeranex" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a></li>
+            <li><a href="https://www.youtube.com/@aveeranex" target="_blank" rel="noopener noreferrer">YouTube &#8599;</a></li>
+            <li><a href="https://www.instagram.com/aveeranex" target="_blank" rel="noopener noreferrer">Instagram &#8599;</a></li>
+          </ul>
+          <p style="font-size:12.5px;color:var(--text-muted);margin:14px 0 0;line-height:1.55;">
+            Hyderabad, Telangana, India<br>Thinking globally.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 AVEERANEX (OPC) PRIVATE LIMITED. All rights reserved.</div>
+        <div class="footer-bottom-links">
+          <a href="/">Welcome Screen</a>
+          <a href="/directors-message">Director's Message</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js?v=dark9"></script>
+</body>
+</html>
