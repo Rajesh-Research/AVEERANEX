@@ -5,6 +5,10 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "destination": "/corporate/:path*",
+      "source": "/corporate/:path*"
+    },
+    {
       "source": "/products/learn",
       "destination": "https://aveeranex-learn.vercel.app/index.html"
     },
@@ -147,6 +151,54 @@
     {
       "source": "/products/learn/:path*",
       "destination": "https://aveeranex-learn.vercel.app/products/learn/:path*"
+    },
+    {
+      "source": "/",
+      "destination": "/corporate/index.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/corporate/index.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/corporate/about.html"
+    },
+    {
+      "source": "/products",
+      "destination": "/corporate/products.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/corporate/contact.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/corporate/privacy.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/corporate/terms.html"
+    },
+    {
+      "source": "/team",
+      "destination": "/corporate/team.html"
+    },
+    {
+      "source": "/vision-mission",
+      "destination": "/corporate/vision-mission.html"
+    },
+    {
+      "source": "/directors-message",
+      "destination": "/corporate/directors-message.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/corporate/projects.html"
+    },
+    {
+      "source": "/assets/:path*",
+      "destination": "/corporate/assets/:path*"
     }
   ],
   "headers": [
@@ -177,3 +229,4 @@
     }
   ]
 }
+
